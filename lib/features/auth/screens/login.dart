@@ -57,7 +57,9 @@ class Login extends StatelessWidget {
                   width: double.infinity,
                   child: CustomElevatedButton(
                     text: "تسجيل الدخول",
-                    onPressed: () {},
+                    onPressed: () {
+                      Navigator.pushNamed(context, AppRoutes.mainLayout);
+                    },
                   ),
                 ),
                 SizedBox(height: 12.h),
